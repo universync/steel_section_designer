@@ -72,8 +72,8 @@ Final project decisions should always be reviewed and verified by qualified engi
 ## 👥 Credits
 
 This program created and developed by
-- Enes Eliağır (RAVEN)
-- Feyzullah Çelik
-- Kübra Atlan
+- [Enes Eliağır (RAVEN)](https://github.com/TheRaven815)
+- [Feyzullah Çelik](https://github.com/FeyzullahClk)
+- [Kübra Atlan](https://github.com/arafkubraa)
 
 All right reserved. UniverSync Team.
